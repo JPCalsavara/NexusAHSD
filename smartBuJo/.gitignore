@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / Expo
+node_modules/
+.expo/
+web-build/
+
+# .NET
+bin/
+obj/
+
+# OS / editor
+.DS_Store
+.vscode/

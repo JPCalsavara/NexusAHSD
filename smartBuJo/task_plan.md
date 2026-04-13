@@ -122,13 +122,18 @@ Phase 4
 ## Next Steps (Reorganized)
 
 1. Backend auth baseline first:
-  - implement JWT auth baseline in API
-  - guard task endpoints that require identity
-  - add integration tests for authenticated and unauthorized scenarios
+
+- implement JWT auth baseline in API
+- guard task endpoints that require identity
+- add integration tests for authenticated and unauthorized scenarios
+
 2. Mobile completion pass:
-  - persist selected theme locally
-  - add update/delete and migration actions in task rows
-  - validate sidebar navigation state against selected list/topic
+
+- persist selected theme locally
+- add update/delete and migration actions in task rows
+- validate sidebar navigation state against selected list/topic
+
 3. Strategy modules kickoff:
-  - deliver first SWOT + OKR entities and endpoints
-  - add minimal mobile views for strategy capture
+
+- deliver first SWOT + OKR entities and endpoints
+- add minimal mobile views for strategy capture

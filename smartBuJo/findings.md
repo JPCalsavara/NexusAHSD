@@ -80,8 +80,8 @@
 | Store journaling and SWOT as separate domain areas            | Preserves separation between memory and strategy         |
 | Handle AI OCR as an ephemeral pipeline                        | Reduces storage risk and supports LGPD goals             |
 | Use AES-256/PBKDF2 for sensitive journal content              | Supports a zero-knowledge style design                   |
-| Move theme toggle to sidebar with annotation                 | Matches user expectation and declutters top bar          |
-| Use transparent task rows with BuJo symbols                  | Preserves analog notebook readability and visual rhythm  |
+| Move theme toggle to sidebar with annotation                  | Matches user expectation and declutters top bar          |
+| Use transparent task rows with BuJo symbols                   | Preserves analog notebook readability and visual rhythm  |
 
 ## Issues Encountered
 

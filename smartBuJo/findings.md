@@ -21,6 +21,9 @@
 - Support encryption and LGPD-friendly image handling.
 - Prioritize app implementation first, then persistence integration.
 - Add a Material-like component library to the React Native app.
+- Move top header controls into a sidebar activated by a larger menu button.
+- Keep dark/light mode available from inside the sidebar with clear annotation.
+- Keep task rows transparent with BuJo symbols and notebook-like handwritten rhythm.
 
 ## Research Findings
 
@@ -53,6 +56,9 @@
 - The project naturally splits into seven phases: scope, domain design, backend, mobile UI, strategy/memory, AI/integrations, and security/verification.
 - The data model is strongly relational and fits PostgreSQL well.
 - AI should consume recent raw logs plus consolidated memory rather than indexed fragments.
+- Sidebar navigation pattern maps better to dense list workflows inspired by task apps.
+- Dot-grid inversion for light/dark mode keeps BuJo identity in both themes.
+- Transparent task rows plus line-height locked to grid spacing improves notebook feel.
 
 ## Technical Decisions
 
@@ -74,6 +80,8 @@
 | Store journaling and SWOT as separate domain areas            | Preserves separation between memory and strategy         |
 | Handle AI OCR as an ephemeral pipeline                        | Reduces storage risk and supports LGPD goals             |
 | Use AES-256/PBKDF2 for sensitive journal content              | Supports a zero-knowledge style design                   |
+| Move theme toggle to sidebar with annotation                 | Matches user expectation and declutters top bar          |
+| Use transparent task rows with BuJo symbols                  | Preserves analog notebook readability and visual rhythm  |
 
 ## Issues Encountered
 

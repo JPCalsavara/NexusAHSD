@@ -45,6 +45,8 @@ Phase 4
 - [x] Configure PostgreSQL and EF Core
 - [x] Implement core CRUD
 - [ ] Implement auth baseline
+- [ ] Add auth integration tests (token + guarded endpoints)
+- [ ] Define tenant-aware auth claims contract for mobile
 - [x] Add backend unit and integration tests
 - **Status:** in_progress
 
@@ -57,6 +59,11 @@ Phase 4
 - [x] Add Docker Compose + run script for local orchestration
 - [x] Connect mobile flows to backend persistence
 - [x] Add frontend unit and integration tests
+- [x] Add dark/light mode with dot-grid inversion
+- [x] Replace top header actions with sidebar navigation
+- [x] Align task rows with transparent notebook style
+- [ ] Persist theme preference locally
+- [ ] Add swipe/update/delete task interactions
 - **Status:** in_progress
 
 ### Phase 5: Strategy & Memory Modules
@@ -111,3 +118,17 @@ Phase 4
 - Update phase status as you progress: pending → in_progress → complete
 - Re-read this plan before major decisions (attention manipulation)
 - Log ALL errors - they help avoid repetition
+
+## Next Steps (Reorganized)
+
+1. Backend auth baseline first:
+  - implement JWT auth baseline in API
+  - guard task endpoints that require identity
+  - add integration tests for authenticated and unauthorized scenarios
+2. Mobile completion pass:
+  - persist selected theme locally
+  - add update/delete and migration actions in task rows
+  - validate sidebar navigation state against selected list/topic
+3. Strategy modules kickoff:
+  - deliver first SWOT + OKR entities and endpoints
+  - add minimal mobile views for strategy capture

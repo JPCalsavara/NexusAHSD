@@ -108,6 +108,12 @@
   - Added Jest setup and frontend tests (unit + integration)
   - Validated all test suites successfully
   - Aligned EF Core/Npgsql package versions to resolve restore/test conflicts
+  - Refactored top navigation into a sidebar with open/close interaction
+  - Added dark/light mode flow with notebook dot-grid inversion
+  - Moved theme toggle control into sidebar with annotation
+  - Restyled task rows as transparent notebook lines with BuJo symbols
+  - Applied handwriting-like rhythm by locking text line-height to grid units
+  - Reorganized roadmap with explicit next-step priority order
 - Files created/modified:
   - mobile/package.json (updated)
   - mobile/App.tsx (updated)
@@ -153,7 +159,7 @@
 | Question             | Answer                                       |
 | -------------------- | -------------------------------------------- |
 | Where am I?          | Phase 4 in progress                          |
-| Where am I going?    | Evolve update/delete UX and auth baseline    |
+| Where am I going?    | Auth baseline first, then mobile completion  |
 | What's the goal?     | Structure the Smart Bullet Journal blueprint |
 | What have I learned? | See findings.md                              |
 | What have I done?    | See above                                    |
